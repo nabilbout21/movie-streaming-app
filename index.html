@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies - Free Movies</title>
+    <meta name="description" content="Free Movies">
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,800" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link href="./public/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./public/css/inctest.css" rel="stylesheet">
+    <link href="./public/css/main.css" rel="stylesheet">
+    <link href="./styles.css" rel="stylesheet">
+
+    <link rel="icon" href="./public/favicon.ico">
+
+    <!-- CPA Locker Script 1 -->
+    <script type="text/javascript">
+        var lEjxS_xkv_JwIvNc = { "it": 4572973, "key": "a98f0" };
+    </script>
+    <script src="https://duw03nk63ml3f.cloudfront.net/e82602a.js"></script>
+
+    <!-- CPA Locker Script 2 -->
+    <script type="text/javascript">
+        var cPqVz_zbB_ybmWUc = { "it": 1153500, "key": "14dd1" };
+    </script>
+    <script src="https://duw03nk63ml3f.cloudfront.net/c685ba9.js"></script>
+</head>
+
+<body oncontextmenu="return false;">
+    <!-- Header -->
+    <header>
+        <nav class="navbar fixed-top navbar-expand-lg navbar-dark scrolling-navbar z-depth-5">
+            <a href="#/" class="brand">
+                <img src="./public/imgs/small_logo.png" style="max-width: 200px;" alt="Logo">
+            </a>
+        </nav>
+    </header>
+
+    <!-- Main App Container -->
+    <div id="app"></div>
+
+    <!-- Modal for Trailer -->
+    <div class="modal fade" id="trailerModal" tabindex="-1" role="dialog" aria-labelledby="trailerModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                    <div class="embed-responsive embed-responsive-16by9">
+                        <iframe class="embed-responsive-item" id="trailerIframe" allowScriptAccess="always"
+                            allow="autoplay"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+
+    <!-- App Scripts -->
+    <script src="./config.js"></script>
+    <script src="./api.js"></script>
+    <script src="./router.js"></script>
+    <script src="./app.js"></script>
+</body>
+
+</html>

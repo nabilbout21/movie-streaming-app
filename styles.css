@@ -1,0 +1,71 @@
+/* Additional custom styles for the client-side app */
+
+/* Smooth transitions for page changes */
+#app {
+    min-height: 100vh;
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Fix for hash navigation */
+a[href^="#"] {
+    text-decoration: none;
+}
+
+/* Loading state */
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+}
+
+.loading::after {
+    content: "Loading...";
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+/* Ensure proper spacing for fixed navbar */
+body {
+    padding-top: 70px;
+}
+
+/* Modal improvements */
+.modal-content {
+    background-color: #000;
+    border: none;
+}
+
+.modal-body {
+    padding: 0;
+}
+
+.modal .close {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    z-index: 1000;
+    color: #fff;
+    opacity: 1;
+    font-size: 2rem;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+    body {
+        padding-top: 60px;
+    }
+    
+    .navbar .brand img {
+        max-width: 150px !important;
+    }
+}
